@@ -22,7 +22,7 @@ If the app crashes, it keeps a short technical report on your phone (time, app a
 ## When the app goes online
 The app only connects over encrypted HTTPS, and only in these cases:
 - **Links you add:** to download sticker packs, the app requests the HTTPS links you entered, when you import them and about once a day while you keep them subscribed. The server behind a link sees your IP address and the request, as with any download. It is run by whoever published the link, not by the developer.
-- **Demo packs (optional):** if you choose *Download more* under *Demo packs*, the app downloads them from GitHub (github.com), which sees your IP address and the request. The demo pack that comes with the app needs no connection.
+- **Demo packs (optional):** if you choose “Download more” under “Demo packs”, the app downloads them from GitHub (github.com), which sees your IP address and the request. The demo pack that comes with the app needs no connection.
 - **Telegram (optional):** if you set up your own Telegram bot, the app sends the bot token, your Telegram user ID, and the stickers, emojis and names of the packs you upload to Telegram's Bot API (api.telegram.org). To find your user ID, it reads the latest messages sent to your bot. If you turn on automatic updates, packs that changed are uploaded again during the daily update. Telegram's privacy policy applies: https://telegram.org/privacy
 - **Discord (optional):** if you set up your own Discord bot, the app sends the bot token, the server ID, and the images and names of the stickers and emojis you sync to Discord's API (discord.com). If you turn on automatic updates, changes are synced during the daily update. Discord's privacy policy applies: https://discord.com/privacy
 
