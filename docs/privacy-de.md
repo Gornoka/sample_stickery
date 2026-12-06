@@ -8,7 +8,7 @@ lang: de
 
 # Datenschutzerklärung von Shinybox
 
-Stand: 5. Dezember 2026
+Stand: 6. Dezember 2026
 
 Shinybox („die App“, Paket com.gornoka.stickers) wird von Lukas Hennies entwickelt. Diese Erklärung beschreibt, was mit Daten passiert, wenn du die App nutzt.
 
@@ -17,6 +17,8 @@ Shinybox hat keinen Server, keine Nutzerkonten, keine Werbung und keine Analyse-
 
 ## Daten auf deinem Handy
 Deine Sticker-Packs, Editor-Projekte, Einstellungen, eingetragene Links und, falls eingerichtet, die Angaben zu deinen Telegram- und Discord-Bots (Bot-Token und -Name, deine Telegram-Nutzer-ID und dein Name, ID und Name des Discord-Servers) liegen im privaten Speicher der App auf deinem Handy. Androids Cloud-Backup ist für die App ausgeschaltet; eine Übertragung von Handy zu Handy beim Einrichten eines neuen Geräts kann deine Packs und Einstellungen mitnehmen, aber nicht deine Bot-Tokens. Ab Android 6 sind die Bot-Tokens außerdem mit einem Schlüssel verschlüsselt, der das Handy nie verlässt. Wenn du die App deinstallierst, werden sie gelöscht, außer Dateien, die du exportiert hast (siehe unten).
+
+Sicherungen, die du erstellst, enthalten deine Packs, Editor-Projekte und Einstellungen (nicht deine Bot-Tokens) und werden dort gespeichert, wo du es festlegst, zum Beispiel in einem Cloud-Ordner; dort gilt die Datenschutzerklärung des jeweiligen Anbieters. Wenn du die automatische Sicherung einschaltest, schreibt die App sie etwa einmal am Tag in den gewählten Ordner, sobald sich etwas geändert hat, und behält die neuesten drei. Beim Entwickler kommen keine Daten an.
 
 Wenn die App abstürzt, speichert sie einen kurzen technischen Bericht auf deinem Handy (Uhrzeit, App- und Android-Version, Gerätemodell und die Stelle im Code der App, an der der Fehler passiert ist; ohne Fehlermeldungen, Namen, Links oder Tokens). Er wird nur verschickt, wenn du ihn selbst teilst, per Mail, Messenger oder als GitHub-Issue, das du selbst anlegst; die neuesten drei Berichte werden aufbewahrt.
 
